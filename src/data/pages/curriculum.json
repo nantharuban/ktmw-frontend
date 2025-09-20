@@ -1,0 +1,238 @@
+{
+  "title": "Curriculum",
+  "subtitle": "Academic Excellence at KTMV",
+  "academicYear": "2025",
+  "deputyPrincipal": {
+    "name": "Mr.S.Mohanraj, SLPS III",
+    "image": "/images/staff/mohan.jpg",
+    "title": "Deputy Principal for Development"
+  },
+  "curriculumManager": {
+    "name": "Mr.S.Kugaraja",
+    "image": "/images/staff/kugan.jpg",
+    "title": "Curriculam Manager"
+  },
+  "sections": [
+    {
+      "id": "management",
+      "type": "hierarchy",
+      "title": "Curriculum Management",
+      "gradeSections": [
+        {
+          "id": "grades-6-7",
+          "grades": "6-7",
+          "sectionalHead": {
+            "name": "Mrs.A.Thiruchelvi, B.A",
+            "image": "/images/staff/thiruchelvi.jpeg",
+            "title": "Sectional Head (Grades 6-7)"
+          },
+          "classes": [
+            {
+              "name": "6A",
+              "classTeacher": {
+                "name": "Mrs. Meera Raj",
+                "image": "/images/staff/teacher-6a.jpg",
+                "title": "Class Teacher 6A"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography"]
+            },
+            {
+              "name": "6B",
+              "classTeacher": {
+                "name": "Mr. Ravi Nathan",
+                "image": "/images/staff/teacher-6b.jpg",
+                "title": "Class Teacher 6B"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography"]
+            },
+            {
+              "name": "7",
+              "classTeacher": {
+                "name": "Ms. Sita Devi",
+                "image": "/images/staff/teacher-7.jpg",
+                "title": "Class Teacher 7"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography", "ICT"]
+            }
+          ]
+        },
+        {
+          "id": "grades-8-9",
+          "grades": "8-9",
+          "sectionalHead": {
+            "name": "Mrs.S.Yuwarani",
+            "image": "/images/staff/yuwarani.jpeg",
+            "title": "Sectional Head (Grades 8-9)"
+          },
+          "classes": [
+            {
+              "name": "8",
+              "classTeacher": {
+                "name": "Mrs. Lakshmi Priya",
+                "image": "/images/staff/teacher-8.jpg",
+                "title": "Class Teacher 8"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography", "ICT", "Health & Physical Education"]
+            },
+            {
+              "name": "9",
+              "classTeacher": {
+                "name": "Mr. Mohan Das",
+                "image": "/images/staff/teacher-9.jpg",
+                "title": "Class Teacher 9"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography", "ICT", "Health & Physical Education"]
+            }
+          ]
+        },
+        {
+          "id": "grades-10-11",
+          "grades": "10-11",
+          "sectionalHead": {
+            "name": "Mrs.S.Yuwarani",
+            "image": "/images/staff/yuwarani.jpeg",
+            "title": "Sectional Head (Grades 10-11)"
+          },
+          "classes": [
+            {
+              "name": "10",
+              "classTeacher": {
+                "name": "Mr. Vijay Kumar",
+                "image": "/images/staff/teacher-10.jpg",
+                "title": "Class Teacher 10"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography", "ICT", "Commerce", "Art"]
+            },
+            {
+              "name": "11",
+              "classTeacher": {
+                "name": "Mrs. Geetha Rani",
+                "image": "/images/staff/teacher-11.jpg",
+                "title": "Class Teacher 11"
+              },
+              "subjects": ["Tamil", "Mathematics", "Science", "English", "History", "Geography", "ICT", "Commerce", "Art"]
+            }
+          ]
+        },
+        {
+          "id": "grades-12-13",
+          "grades": "12-13",
+          "stream": "Arts Stream",
+          "sectionalHead": {
+            "name": "Dr. Malini Perera",
+            "image": "/images/staff/section-head-12-13.jpg",
+            "title": "Sectional Head (Grades 12-13 - Arts Stream)"
+          },
+          "classes": [
+            {
+              "name": "12",
+              "classTeacher": {
+                "name": "Mr. Selvam Raj",
+                "image": "/images/staff/teacher-12.jpg",
+                "title": "Class Teacher 12"
+              },
+              "subjects": ["Tamil", "English", "History", "Geography", "Economics", "Political Science"]
+            },
+            {
+              "name": "13",
+              "classTeacher": {
+                "name": "Mrs. Nisha Patel",
+                "image": "/images/staff/teacher-13.jpg",
+                "title": "Class Teacher 13"
+              },
+              "subjects": ["Tamil", "English", "History", "Geography", "Economics", "Political Science"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "type": "process",
+      "title": "Curriculum Implementation and Evaluation",
+      "subtitle": "Academic Navigator Project",
+      "processes": [
+        {
+          "id": "work-plan",
+          "title": "Work Plan Approval",
+          "description": "Annual academic work plan review and approval process"
+        },
+        {
+          "id": "activity-plan",
+          "title": "Activity Plan Approval", 
+          "description": "Curriculum activity planning and implementation approval"
+        },
+        {
+          "id": "monitoring",
+          "title": "Teaching Learning Monitoring and Supervision",
+          "description": "Continuous monitoring of teaching-learning processes"
+        },
+        {
+          "id": "exercise-evaluation",
+          "title": "Exercise Book Evaluation",
+          "description": "Regular evaluation of student exercise books and assignments"
+        },
+        {
+          "id": "sba-unit-test",
+          "title": "SBA, Unit Test",
+          "description": "School-Based Assessment and unit testing coordination"
+        },
+        {
+          "id": "term-test",
+          "title": "Term Test",
+          "description": "Term examination planning and execution"
+        },
+        {
+          "id": "record-monitoring",
+          "title": "Class Record Book Monitoring",
+          "description": "Monitoring and evaluation of class record maintenance"
+        }
+      ]
+    },
+    {
+      "id": "achievements",
+      "type": "cards", 
+      "title": "Curriculum Achievements",
+      "subtitle": "Academic Year 2025 Performance",
+      "committee": {
+        "name": "Mrs.G.Nantharuban, M.Ed",
+        "image": "/images/staff/gayani.png",
+        "title": "Data Management and Analysis Committee Head"
+      },
+      "achievementCards": [
+        {
+          "id": "ol-best",
+          "title": "G.C.E (O/L) Best Performers",
+          "subtitle": "Last Year Results",
+          "value": "95%",
+          "description": "Students achieving 9 A's",
+          "icon": "🏆"
+        },
+        {
+          "id": "al-best", 
+          "title": "G.C.E (A/L) Best Performers",
+          "subtitle": "Last Year Results",
+          "value": "88%",
+          "description": "Students achieving 3 A's",
+          "icon": "🎓"
+        },
+        {
+          "id": "ol-overall",
+          "title": "G.C.E (O/L) Overall Performance",
+          "subtitle": "Last Year Results + Others",
+          "value": "92%",
+          "description": "Overall pass rate",
+          "icon": "📈"
+        },
+        {
+          "id": "al-overall",
+          "title": "G.C.E (A/L) Overall Performance", 
+          "subtitle": "Last Year Results + Others",
+          "value": "85%",
+          "description": "Overall pass rate",
+          "icon": "📊"
+        }
+      ]
+    }
+  ]
+}

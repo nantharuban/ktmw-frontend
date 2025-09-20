@@ -1,0 +1,10 @@
+ESLint Setup Description for Agent Handoff
+This project uses a semi-automated ESLint configuration based on three modular files to ensure consistent linting across agents and deployments:
+
+eslint-base.json Located at src/config/eslint/eslint-base.json Contains shared rules: recommended presets, stylistic preferences, and plugin configs. This file is reused across multiple projects.
+
+eslint-agent.json Located at src/config/eslint/eslint-agent.json Defines agent-specific overrides—such as relaxed console rules, slot injection exceptions, or curriculum-specific validations.
+
+.eslintrc.json Located at the project root Merges both configs using "extends" to apply base + agent rules. This file is the entry point for ESLint in the current project.
+
+Agents can inject or override rules by updating eslint-agent.json, without modifying the shared base. This structure supports scalable linting, slot-based rule injection, and curriculum-aware validation across multiple frontend and backend modules.

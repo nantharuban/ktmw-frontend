@@ -1,0 +1,98 @@
+{
+  "title": "Our Supporters",
+  "subtitle": "Community Partners Who Make Our Mission Possible",
+  "academicYear": "2025",
+  "description": "We are grateful to our dedicated supporters who contribute to the growth and success of KTMV through their generous assistance and commitment to quality education.",
+
+  "individualSupporters": {
+    "title": "Individual Supporters",
+    "supporters": [
+      {
+        "id": "individual-1",
+        "name": "Mr. Rajesh Kumar",
+        "photo": "/images/supporters/individual-1.png"
+      },
+      {
+        "id": "individual-2",
+        "name": "Mrs. Sita Devi",
+        "photo": "/images/supporters/individual-2.jpg"
+      },
+      {
+        "id": "individual-3",
+        "name": "Dr. Arun Sharma",
+        "photo": "/images/supporters/individual-3.jpg"
+      },
+      {
+        "id": "individual-4",
+        "name": "Ms. Priya Kumari",
+        "photo": "/images/supporters/individual-4.jpg"
+      },
+      {
+        "id": "individual-5",
+        "name": "Mr. Suresh Raj",
+        "photo": "/images/supporters/individual-5.jpg"
+      },
+      {
+        "id": "individual-6",
+        "name": "Mrs. Meera Lakshmi",
+        "photo": "/images/supporters/individual-6.jpg"
+      },
+      {
+        "id": "individual-7",
+        "name": "Mr. Vikram Singh",
+        "photo": "/images/supporters/individual-7.jpg"
+      },
+      {
+        "id": "individual-8",
+        "name": "Dr. Kamala Devi",
+        "photo": "/images/supporters/individual-8.jpg"
+      }
+    ]
+  },
+
+  "organizationSupporters": {
+    "title": "Organization Supporters", 
+    "supporters": [
+      {
+        "id": "org-1",
+        "name": "Malaya Makkal Onriyam",
+        "photo": "/images/supporters/mmo.jpeg"
+      },
+      {
+        "id": "org-2",
+        "name": "Local Business Council",
+        "photo": "/images/supporters/org-2.jpg"
+      },
+      {
+        "id": "org-3",
+        "name": "Education Foundation",
+        "photo": "/images/supporters/org-3.jpg"
+      },
+      {
+        "id": "org-4",
+        "name": "Community Development Bank",
+        "photo": "/images/supporters/org-4.jpg"
+      },
+      {
+        "id": "org-5",
+        "name": "Parent-Teacher Association",
+        "photo": "/images/supporters/org-5.jpg"
+      },
+      {
+        "id": "org-6",
+        "name": "Alumni Association",
+        "photo": "/images/supporters/org-6.jpg"
+      },
+      {
+        "id": "org-7",
+        "name": "Regional Chamber of Commerce",
+        "photo": "/images/supporters/org-7.jpg"
+      },
+      {
+        "id": "org-8",
+        "name": "Technology Partners Group",
+        "photo": "/images/supporters/org-8.jpg"
+      }
+    ]
+  }
+}

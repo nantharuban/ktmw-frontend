@@ -1,0 +1,41 @@
+{
+  "projectStats": {
+    "completed": 45,
+    "ongoing": 18,
+    "upcoming": 12,
+    "totalAwards": 67
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Smart Campus Management System",
+      "introduction": "An integrated digital solution to streamline campus operations, student management, and academic processes using modern web technologies and mobile applications.",
+      "status": "completed",
+      "category": "technology",
+      "startDate": "2023-01-15",
+      "endDate": "2023-12-20",
+      "projectManager": {
+        "name": "Dr. K. Murugan",
+        "designation": "Senior IT Coordinator",
+        "photo": "/images/staff/murugan.jpg",
+        "experience": "15+ years in Educational Technology"
+      },
+      "teamMembers": [
+        { "name": "Arun Kumar", "role": "Lead Developer", "grade": "Grade 12" }
+      ],
+      "objectives": [
+        "Digitize student registration and enrollment processes",
+        "Create unified dashboard for teachers and administrators"
+      ],
+      "achievements": [
+        "Reduced enrollment processing time by 70%",
+        "Won 1st Place at Provincial Tech Fair 2023"
+      ],
+      "technologies": ["React.js", "Node.js", "PostgreSQL", "React Native"],
+      "budget": "Rs. 250,000",
+      "image": "/images/projects/smart-campus.jpg",
+      "documentation": "/docs/smart-campus-final-report.pdf",
+      "status_symbol": "★"
+    }
+  ]
+}

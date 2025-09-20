@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Home",
+    "href": "/"
+  },
+  {
+    "name": "Academics",
+    "href": "/academics",
+    "dropdown": [
+      {
+        "name": "Curriculum",
+        "href": "/curriculum"
+      },
+      {
+        "name": "Co-Curricular",
+        "href": "/co-curricular"
+      }
+    ]
+  },
+  {
+    "name": "Team",
+    "href": "/team"
+  },
+  {
+    "name": "News",
+    "href": "/news"
+  },
+  {
+    "name": "Achievements",
+    "href": "/achievements"
+  },
+  {
+    "name": "Projects",
+    "href": "/projects",
+    "dropdown": [
+      {
+        "name": "All Projects",
+        "href": "/projects",
+        "icon": "UsersIcon",
+        "description": "View all school projects"
+      },
+      {
+        "name": "Project Management",
+        "href": "/project-management",
+        "icon": "CogIcon",
+        "description": "Administrative workflow"
+      },
+      {
+        "name": "Completed Projects",
+        "href": "/projects?status=completed",
+        "icon": "CheckCircleIcon",
+        "description": "Successfully finished projects"
+      },
+      {
+        "name": "Ongoing Projects",
+        "href": "/projects?status=ongoing",
+        "icon": "ClockIcon",
+        "description": "Currently active projects"
+      },
+      {
+        "name": "Upcoming Projects",
+        "href": "/projects?status=upcoming",
+        "icon": "CalendarIcon",
+        "description": "Planned future projects"
+      }
+    ]
+  },
+  {
+    "name": "Supporters",
+    "href": "/supporters"
+  },
+  {
+    "name": "Contact",
+    "href": "/contact"
+  }
+]

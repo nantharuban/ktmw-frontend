@@ -1,0 +1,321 @@
+{
+  "title": "Our Team",
+  "subtitle": "Dedicated Educators and Support Staff",
+  "academicYear": "2025",
+  "description": "Meet our committed team of educators and support staff who work together to provide quality education and maintain our school's excellence.",
+  
+  "academicStaff": {
+    "title": "Academic Staff",
+    "leadership": [
+      {
+        "id": "principal",
+        "name": "J. Nantharuban, SLPS",
+        "photo": "/images/staff/nanthan1.jpg",
+        "position": "Principal",
+        "category": "academic",
+        "education": ["B.IT Bachelor of Information Technology", "M.Sc - Master of Science"],
+        "professional": ["Post Graduate Diploma in Educational Management","NDT - National Diploma in Teaching - Science"],
+        "others": ["Wep Developer - PHP", "Database Administrator - MySql","Data Analyst - Python","Desktop App Developer - C#","Social Engineering - Cyber Security"],
+        "joinedDate": "2017-01-04",
+        "experienceYears": 20,
+        "email": "j.nantharuban@gmail.com",
+        "extension": "94772536523",
+        "subjects": ["Science, Mathematics, ICT"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      },
+      {
+        "id": "deputy-principal",
+        "name": "Mr.S.Mohanraj, SLPS",
+        "photo": "/images/staff/mohanraj.jpeg",
+        "position": "Deputy Principal",
+        "category": "academic",
+        "education": ["B.A."],
+        "professional": ["National Diploma in Teaching","Post Graduate Diploma in Education"],
+        "joinedDate": "2017-03-01",
+        "experienceYears": 15,
+        "email": "deputy@ktmv.lk",
+        "extension": "94779839164",
+        "subjects": ["Political Science", "History", "Geography"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      },
+      {
+        "id": "assistant-principal",
+        "name": "Mr. R. Aingaran, M.A",
+        "photo": "/images/staff/aingaran1.jpg",
+        "position": "Assistant Principal - Co-Curriculum",
+        "category": "academic",
+        "education": ["B.A. (Hons) Tamil Literature", "M.A. Tamil Literature"],
+        "professional": ["B.Ed"],
+        "others": ["Diploma in Human Rights"],
+        "joinedDate": "2018-06-15",
+        "experienceYears": 12,
+        "email": "assistant@ktmv.lk",
+        "extension": "94765455532",
+        "subjects": ["Hindu Civilization", "Tamil"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      },
+      {
+        "id": "development-officer",
+        "name": "Mrs.S.Manoranjani, B.A",
+        "photo": "/images/staff/manoranjani.jpeg",
+        "position": "Development Officer",
+        "category": "academic",
+        "education": ["B.A. (Hons)"],
+        "joinedDate": "2018-06-15",
+        "experienceYears": 12,
+        "email": "assistant@ktmv.lk",
+        "extension": "94765455532",
+        "subjects": ["Hindu Civilization", "Tamil"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      }
+    ],
+
+    "consultantTeam": [
+      {
+        "id": "consultant-1",
+        "name": "Mrs.G.Nantharuban",
+        "photo": "/images/staff/gayani1.jpg",
+        "position": "Data Analytics",
+        "category": "academic",
+        "joinedDate": "2020-01-01",
+        "experienceYears": 8,
+        "email": "g.nantharuban@gmail.com",
+        "extension": "94776564531",
+        "education": ["B.A."],
+        "professional": ["Post Graduate Diploma in Education","M.Ed"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      },
+      {
+        "id": "consultant-2", 
+        "name": "Mrs.J.Yogani",
+        "photo": "/images/staff/yogani.jpeg",
+        "position": "Curriculum Mentor",
+        "category": "academic",
+        "joinedDate": "2019-01-01",
+        "experienceYears": 10,
+        "email": "consultant2@ktmv.lk",
+        "extension": "106",
+        "education": ["B.A."],
+        "professional": ["Post Graduate Diploma in Education"],
+        "languages": ["Tamil", "English","Sinhala"]
+      },
+      {
+        "id": "consultant-3",
+        "name": "Mr.S.Kugaraja",
+        "photo": "/images/staff/kugan1.jpg",
+        "position": "Curriculum Implementation",
+        "category": "academic",
+        "joinedDate": "2021-01-01",
+        "experienceYears": 6,
+        "email": "consultant3@ktmv.lk",
+        "extension": "107",
+        "languages": ["Tamil", "English", "Sinhala"]
+      },
+      {
+        "id": "consultant-4",
+        "name": "Mrs.S.Jeyakumar",
+        "photo": "/images/staff/sudeciny.jpeg",
+        "position": "Project Management",
+        "category": "academic",
+        "joinedDate": "2022-01-01",
+        "experienceYears": 4,
+        "email": "consultant4@ktmv.lk",
+        "extension": "108",
+        "education": ["B.A. (Hons) Economics", "M.A. Economics","M.Phil Economics"],
+        "professional": ["Post Graduate Diploma in Education"],
+    
+        "languages": ["Tamil", "English"]
+      }
+    ],
+    
+    "sectionHeads": [
+      {
+        "id": "primary-head",
+        "name": "Mrs.A.Thiruchelvi",
+        "photo": "/images/staff/thiru1.jpg",
+        "position": "Section Head",
+        "department": "Lower Secondary (Grades 6-7)",
+        "category": "academic",
+        "education": ["B.A."],
+        "professional": ["National Diploma in Teaching"],
+        "joinedDate": "2019-02-01",
+        "experienceYears": 10,
+        "email": "primary@ktmv.lk",
+        "extension": "201",
+        "subjects": ["Tamil Language","Religion"],
+        "languages": ["Tamil", "Sinhala"]
+      },
+      {
+        "id": "junior-head",
+        "name": "Mrs.S.Jeyakumar",
+        "photo": "/images/staff/sudeciny.jpeg",
+        "position": "Section Head",
+        "department": "Lower Secondary (Grades 7-8)",
+        "category": "academic",
+       "education": ["B.A. (Hons) Economics", "M.A. Economics","M.Phil Economics"],
+        "professional": ["Post Graduate Diploma in Education"],    
+        "others": ["Research Methodology","Journal Publishing"],
+        "joinedDate": "2020-01-10",
+        "experienceYears": 8,
+        "email": "junior@ktmv.lk",
+        "extension": "202",
+        "subjects": ["Economics", "Mathematics"],
+        "languages": ["Tamil", "English"]
+      },
+      {
+        "id": "senior-head",
+        "name": "Mrs.S.Yuwarai",
+        "photo": "/images/staff/yuwarani.jpeg",
+        "position": "Section Head",
+        "department": "Senior Secondary (Grades 10-11)",
+        "category": "academic",
+        "education": ["B.A. Music"],
+        "professional": ["National Diploma in Teaching"],
+        "joinedDate": "2016-08-01",
+        "experienceYears": 14,
+        "email": "senior@ktmv.lk",
+        "extension": "203",
+        "subjects": ["Music"],
+        "languages": ["Tamil", "Sinhala"]
+      },
+      {
+        "id": "advanced-head",
+        "name": "Mrs.R.Devika",
+        "photo": "/images/staff/devika1.jpg",
+        "position": "Section Head",
+        "department": "Advanced Level (Grades 12-13)",
+        "category": "academic",
+        "education": ["B.A. (Hons) Geography", "M.A. History", "Ph.D. in History"],
+        "professional": ["B.Ed"],
+        "others": ["Research Methodology Certificate"],
+        "joinedDate": "2014-07-15",
+        "experienceYears": 18,
+        "email": "advanced@ktmv.lk",
+        "extension": "204",
+        "subjects": ["History", "Political Science"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      }
+    ],
+
+    "classTeachers": [
+      {
+        "id": "teacher-1",
+        "name": "Mrs. Lakshmi Priya",
+        "photo": "/images/team/teacher-1.jpg",
+        "position": "Class Teacher - Grade 1",
+        "department": "Primary Section",
+        "category": "academic",
+        "education": ["B.A. Primary Education"],
+        "professional": ["B.Ed"],
+        "joinedDate": "2021-01-05",
+        "experienceYears": 5,
+        "email": "grade1@ktmv.lk",
+        "subjects": ["Grade 1 All Subjects"],
+        "languages": ["Tamil", "English"]
+      },
+      {
+        "id": "teacher-2", 
+        "name": "Mr. Vijay Singh",
+        "photo": "/images/team/teacher-2.jpg",
+        "position": "Class Teacher - Grade 2",
+        "department": "Primary Section",
+        "category": "academic",
+        "education": ["B.Ed"],
+        "professional": ["Diploma in Teaching"],
+        "others": ["Computer Literacy"],
+        "joinedDate": "2020-06-10",
+        "experienceYears": 7,
+        "email": "grade2@ktmv.lk",
+        "subjects": ["Grade 2 All Subjects"],
+        "languages": ["Tamil", "English"]
+      },
+      {
+        "id": "teacher-3",
+        "name": "Ms. Kavitha Nair",
+        "photo": "/images/team/teacher-3.jpg",
+        "position": "Mathematics Teacher",
+        "department": "Junior Secondary",
+        "category": "academic",
+        "education": ["B.Sc. Mathematics"],
+        "professional": ["B.Ed"],
+        "joinedDate": "2019-04-01",
+        "experienceYears": 9,
+        "email": "math@ktmv.lk",
+        "subjects": ["Mathematics", "Statistics"],
+        "languages": ["Tamil", "English"]
+      }
+    ],
+    "subjectIncharge": [
+  {
+    "id": "science-incharge",
+    "name": "Mr. Science Guy",
+    "photo": "/images/team/development-officer.jpg",
+        "position": "Development Office Staff",
+        "category": "non_academic",
+        "education": ["Diploma in Business Administration"],
+        "professional": ["Project Management Certificate"],
+        "others": ["Grant Writing Workshop"],
+        "joinedDate": "2018-09-01",
+        "experienceYears": 8,
+        "email": "development@ktmv.lk",
+        "extension": "301",
+        "responsibilities": ["Grant Applications", "Fundraising", "Project Coordination", "Community Relations"],
+        "languages": ["Tamil", "English", "Sinhala"]
+  
+  }
+]
+  },
+  
+
+  "supportStaff": {
+    "title": "Support Staff",
+    "members": [
+      {
+        "id": "development-officer",
+        "name": "Mr. Roshan Perera",
+        "photo": "/images/team/development-officer.jpg",
+        "position": "Development Office Staff",
+        "category": "non_academic",
+        "education": ["Diploma in Business Administration"],
+        "professional": ["Project Management Certificate"],
+        "others": ["Grant Writing Workshop"],
+        "joinedDate": "2018-09-01",
+        "experienceYears": 8,
+        "email": "development@ktmv.lk",
+        "extension": "301",
+        "responsibilities": ["Grant Applications", "Fundraising", "Project Coordination", "Community Relations"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      },
+      {
+        "id": "security-assistant",
+        "name": "Mr. Sampath Kumar",
+        "photo": "/images/team/security-assistant.jpg",
+        "position": "Security Assistant",
+        "category": "non_academic",
+        "professional": ["Security Training Certificate"],
+        "others": ["First Aid Training"],
+        "joinedDate": "2022-01-15",
+        "experienceYears": 3,
+        "email": "security@ktmv.lk",
+        "extension": "302",
+        "responsibilities": ["Campus Security", "Student Safety", "Visitor Management", "Emergency Response"],
+        "languages": ["Tamil", "Sinhala"]
+      },
+      {
+        "id": "office-assistant",
+        "name": "Mrs. Indira Fernando",
+        "photo": "/images/team/office-assistant.jpg",
+        "position": "Office Assistant",
+        "category": "non_academic",
+        "education": ["G.C.E. Advanced Level"],
+        "others": ["Computer Skills Certificate"],
+        "joinedDate": "2019-11-01",
+        "experienceYears": 6,
+        "email": "office@ktmv.lk",
+        "extension": "303",
+        "responsibilities": ["Administrative Support", "Data Entry", "Student Records", "Office Management"],
+        "languages": ["Tamil", "English", "Sinhala"]
+      }
+    ]
+  }
+}

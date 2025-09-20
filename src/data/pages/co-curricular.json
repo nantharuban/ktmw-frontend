@@ -1,0 +1,365 @@
+{
+  "title": "Co-Curricular",
+  "subtitle": "Holistic Development Beyond Academics",
+  "academicYear": "2025",
+  "description": "Our co-curricular program focuses on developing well-rounded individuals through various activities that complement academic learning. We believe in nurturing physical, intellectual, social, and emotional growth through structured programs.",
+  "assistantPrincipal": {
+    "name": "Mr. R. Aingaran, M.A",
+    "image": "/images/staff/assistant-principal.jpg",
+    "title": "Assistant Principal - Co-Curriculum Development"
+  },
+  "developmentSections": [
+    {
+      "id": "physical-development",
+      "title": "Physical Development",
+      "icon": "🏃‍♂️",
+      "description": "Building physical fitness and sportsmanship",
+      "activities": [
+        {
+          "name": "Outdoor Games",
+          "inCharge": {
+            "name": "Mr. Sunil Fernando",
+            "image": "/images/staff/outdoor-games-head.jpg",
+            "title": "Outdoor Games Section Head"
+          },
+          "status": "not_implemented",
+          "description": "Cricket, Football, Athletics, Volleyball"
+        },
+        {
+          "name": "Indoor Games",
+          "inCharge": {
+            "name": "Ms. Priya Kumari",
+            "image": "/images/staff/indoor-games-head.jpg",
+            "title": "Indoor Games Section Head"
+          },
+          "status": "active",
+          "description": "Table Tennis, Chess, Carrom, Badminton"
+        }
+      ]
+    },
+    {
+      "id": "critical-thinking",
+      "title": "Critical Thinking Development",
+      "icon": "🧠",
+      "description": "Enhancing analytical and problem-solving skills",
+      "activities": [
+        {
+          "name": "Subject Clubs",
+          "inCharge": {
+            "name": "Dr. Malini Rajesh",
+            "image": "/images/staff/subject-clubs-head.jpg",
+            "title": "Subject Clubs Coordinator"
+          },
+          "status": "active",
+          "description": "Mathematics, Science, Literature Clubs"
+        },
+        {
+          "name": "Debate Forum",
+          "inCharge": {
+            "name": "Mr. Arjun Sharma",
+            "image": "/images/staff/debate-head.jpg",
+            "title": "Debate Forum Coordinator"
+          },
+          "status": "active",
+          "description": "Inter-class and inter-school debates"
+        },
+        {
+          "name": "Innovation Club",
+          "inCharge": {
+            "name": "Ms. Kavitha Nair",
+            "image": "/images/staff/innovation-head.jpg",
+            "title": "Innovation Club Head"
+          },
+          "status": "not_implemented",
+          "description": "STEM projects and creative solutions"
+        },
+        {
+          "name": "Magazine Club",
+          "inCharge": {
+            "name": "Mrs. Sushila Devi",
+            "image": "/images/staff/magazine-head.jpg",
+            "title": "Magazine Club Editor"
+          },
+          "status": "active",
+          "description": "School publication and writing activities"
+        }
+      ]
+    },
+    {
+      "id": "personality-development",
+      "title": "Personality Development",
+      "icon": "🌟",
+      "description": "Building character and individual expression",
+      "activities": [
+        {
+          "name": "Leadership Training",
+          "inCharge": {
+            "name": "Mr. Rajesh Kumar",
+            "image": "/images/staff/leadership-head.jpg",
+            "title": "Leadership Training Coordinator"
+          },
+          "status": "active",
+          "description": "Student council and leadership workshops"
+        },
+        {
+          "name": "Aesthetics (Art, Music, Dance)",
+          "inCharge": {
+            "name": "Ms. Lakshmi Priya",
+            "image": "/images/staff/aesthetics-head.jpg",
+            "title": "Aesthetics Program Head"
+          },
+          "status": "active",
+          "description": "Creative arts and cultural expression"
+        }
+      ]
+    },
+    {
+      "id": "social-development",
+      "title": "Social Development",
+      "icon": "🤝",
+      "description": "Community service and social responsibility",
+      "activities": [
+        {
+          "name": "Shramadana",
+          "inCharge": {
+            "name": "Mr. Dinesh Perera",
+            "image": "/images/staff/shramadana-head.jpg",
+            "title": "Community Service Coordinator"
+          },
+          "status": "active",
+          "description": "Community service and volunteer work"
+        },
+        {
+          "name": "Disaster Management & Drug Prevention",
+          "inCharge": {
+            "name": "Mrs. Nayani Silva",
+            "image": "/images/staff/disaster-head.jpg",
+            "title": "Safety & Prevention Officer"
+          },
+          "status": "active",
+          "description": "Emergency preparedness and awareness programs"
+        },
+        {
+          "name": "Environmental Protection",
+          "inCharge": {
+            "name": "Ms. Thilini Fernando",
+            "image": "/images/staff/environment-head.jpg",
+            "title": "Environmental Club Head"
+          },
+          "status": "active",
+          "description": "Eco-friendly initiatives and conservation"
+        }
+      ]
+    },
+    {
+      "id": "skill-development",
+      "title": "Skill Development",
+      "icon": "🛠️",
+      "description": "Practical skills for life and career",
+      "activities": [
+        {
+          "name": "Communication Club",
+          "inCharge": {
+            "name": "Mr. Sampath Raj",
+            "image": "/images/staff/communication-head.jpg",
+            "title": "Communication Skills Trainer"
+          },
+          "status": "active",
+          "description": "Public speaking and presentation skills"
+        },
+        {
+          "name": "School Garden",
+          "inCharge": {
+            "name": "Mrs. Kumari Devi",
+            "image": "/images/staff/garden-head.jpg",
+            "title": "School Garden Supervisor"
+          },
+          "status": "active",
+          "description": "Agricultural skills and food production"
+        },
+        {
+          "name": "ICT Club",
+          "inCharge": {
+            "name": "Mr. Anil Kumar",
+            "image": "/images/staff/ict-head.jpg",
+            "title": "ICT Club Coordinator"
+          },
+          "status": "not_implemented",
+          "description": "Computer programming and digital literacy"
+        }
+      ]
+    },
+    {
+      "id": "culture-conduct",
+      "title": "Culture & Conduct Development",
+      "icon": "🎭",
+      "description": "Cultural heritage and moral values",
+      "activities": [
+        {
+          "name": "Value-based Activities",
+          "inCharge": {
+            "name": "Mrs. Seetha Lakshmi",
+            "image": "/images/staff/values-head.jpg",
+            "title": "Values Education Coordinator"
+          },
+          "status": "active",
+          "description": "Character building and ethical development"
+        },
+        {
+          "name": "Festivals",
+          "inCharge": {
+            "name": "Mr. Manoj Rajesh",
+            "image": "/images/staff/festivals-head.jpg",
+            "title": "Cultural Events Coordinator"
+          },
+          "status": "active",
+          "description": "Traditional and religious celebrations"
+        },
+        {
+          "name": "Educational Tours",
+          "inCharge": {
+            "name": "Ms. Kamala Devi",
+            "image": "/images/staff/tours-head.jpg",
+            "title": "Educational Tours Organizer"
+          },
+          "status": "active",
+          "description": "Learning expeditions and field studies"
+        },
+        {
+          "name": "Field Trips",
+          "inCharge": {
+            "name": "Mr. Roshan Silva",
+            "image": "/images/staff/trips-head.jpg",
+            "title": "Field Trip Coordinator"
+          },
+          "status": "active",
+          "description": "Local and regional educational visits"
+        }
+      ]
+    },
+    {
+      "id": "citizen-training",
+      "title": "Citizen Training Development",
+      "icon": "🏛️",
+      "description": "Civic responsibility and democratic participation",
+      "activities": [
+        {
+          "name": "Co-operative Bank",
+          "inCharge": {
+            "name": "Mrs. Indira Kumari",
+            "image": "/images/staff/bank-head.jpg",
+            "title": "Student Banking Coordinator"
+          },
+          "status": "active",
+          "description": "Financial literacy and savings habits"
+        },
+        {
+          "name": "Student Parliament",
+          "inCharge": {
+            "name": "Mr. Vijay Prakash",
+            "image": "/images/staff/parliament-head.jpg",
+            "title": "Student Government Advisor"
+          },
+          "status": "active",
+          "description": "Democratic processes and student representation"
+        },
+        {
+          "name": "Student Research",
+          "inCharge": {
+            "name": "Dr. Priya Sharma",
+            "image": "/images/staff/research-head.jpg",
+            "title": "Student Research Supervisor"
+          },
+          "status": "not_implemented",
+          "description": "Independent research projects and methodology"
+        }
+      ]
+    }
+  ],
+  "achievements": {
+    "title": "Co-Curricular Achievements",
+    "categories": [
+      {
+        "id": "latest",
+        "title": "Latest Achievements (2024-2025)",
+        "events": [
+          {
+            "eventName": "Inter-School Cricket Championship",
+            "photos": [
+              "/images/achievements/cricket-2025-1.jpg",
+              "/images/achievements/cricket-2025-2.jpg",
+              "/images/achievements/cricket-2025-3.jpg"
+            ],
+            "section": "Physical Development - Outdoor Games",
+            "inChargeTeacher": "Mr. Sunil Fernando",
+            "participants": [
+              "Arun Kumar (Captain)",
+              "Rajesh Nair",
+              "Suresh Devi",
+              "Mohan Raj",
+              "Vikram Singh"
+            ],
+            "award": "Champions - 1st Place",
+            "date": "March 2025"
+          },
+          {
+            "eventName": "Science Exhibition",
+            "photos": [
+              "/images/achievements/1.jpeg",
+              "/images/achievements/2.jpeg"
+            ],
+            "section": "Critical Thinking - Subject Clubs",
+            "inChargeTeacher": "Dr. Malini Rajesh",
+            "participants": [
+              "Priya Kumari",
+              "Arjun Sharma",
+              "Kavitha Nair"
+            ],
+            "award": "Best Innovation Award",
+            "date": "February 2025"
+          }
+        ]
+      },
+      {
+        "id": "previous",
+        "title": "Previous Achievements (2023-2024)",
+        "events": [
+          {
+            "eventName": "District Debate Competition",
+            "photos": [
+              "/images/achievements/debate-2024-1.jpg",
+              "/images/achievements/debate-2024-2.jpg"
+            ],
+            "section": "Critical Thinking - Debate Forum",
+            "inChargeTeacher": "Mr. Arjun Sharma",
+            "participants": [
+              "Lakshmi Priya",
+              "Dinesh Perera",
+              "Sita Devi"
+            ],
+            "award": "2nd Place",
+            "date": "November 2024"
+          },
+          {
+            "eventName": "Cultural Festival",
+            "photos": [
+              "/images/achievements/cultural-2024-1.jpg",
+              "/images/achievements/cultural-2024-2.jpg",
+              "/images/achievements/cultural-2024-3.jpg"
+            ],
+            "section": "Culture & Conduct - Festivals",
+            "inChargeTeacher": "Mr. Manoj Rajesh",
+            "participants": [
+              "Meera Raj",
+              "Ravi Nathan",
+              "Kumari Devi",
+              "Sampath Raj"
+            ],
+            "award": "Best Traditional Performance",
+            "date": "September 2024"
+          }
+        ]
+      }
+    ]
+  }
+}

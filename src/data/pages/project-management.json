@@ -1,0 +1,433 @@
+{
+  "projectManager": {
+    "name": "Mr. S. Kugaraja",
+    "designation": "Project Management Coordinator",
+    "photo": "/images/staff/kugaraja.jpg",
+    "experience": "12+ years in Project Management",
+    "email": "kugaraja@ktmv.edu.lk",
+    "phone": "+94 77 123 4567"
+  },
+  "workflowSteps": [
+    {
+      "id": 1,
+      "title": "Review Project Proposal",
+      "description": "Initial review and assessment of submitted project proposals from teachers and students",
+      "icon": "FileCheck",
+      "status": "active",
+      "completedProjects": 45,
+      "pendingProjects": 8
+    },
+    {
+      "id": 2,
+      "title": "Approval for Project",
+      "description": "Project approval process, resource allocation, and timeline establishment",
+      "icon": "CheckCircle",
+      "status": "active", 
+      "completedProjects": 38,
+      "pendingProjects": 12
+    },
+    {
+      "id": 3,
+      "title": "Project Supervision",
+      "description": "Continuous monitoring, guidance, and progress tracking throughout project lifecycle",
+      "icon": "Eye",
+      "status": "ongoing",
+      "activeProjects": 22,
+      "totalSupervised": 156
+    },
+    {
+      "id": 4,
+      "title": "Project Report Review",
+      "description": "Comprehensive evaluation of project deliverables, documentation, and outcomes",
+      "icon": "FileText",
+      "status": "active",
+      "completedReviews": 34,
+      "pendingReviews": 6
+    },
+    {
+      "id": 5,
+      "title": "Rating Project",
+      "description": "Final assessment, grading, and recognition of completed projects",
+      "icon": "Star",
+      "status": "active",
+      "ratedProjects": 32,
+      "averageRating": 4.2
+    }
+  ],
+  "teacherProjects": [
+    {
+      "id": 1,
+      "title": "Digital Learning Platform Development",
+      "description": "Comprehensive e-learning platform with interactive modules and assessment tools",
+      "type": "group",
+      "status": "ongoing",
+      "priority": "high",
+      "startDate": "2024-01-15",
+      "expectedEndDate": "2024-12-30",
+      "budget": "Rs. 450,000",
+      "department": "IT & Mathematics",
+      "leader": {
+        "name": "Dr. K. Murugan",
+        "designation": "Senior IT Coordinator",
+        "photo": "/images/staff/murugan.jpg",
+        "experience": "15+ years in Educational Technology",
+        "email": "murugan@ktmv.edu.lk",
+        "phone": "+94 77 234 5678",
+        "role": "Project Leader"
+      },
+      "members": [
+        {
+          "name": "Mrs. S. Priya",
+          "designation": "Computer Science Teacher",
+          "photo": "/images/staff/priya.jpg",
+          "experience": "8 years",
+          "email": "priya@ktmv.edu.lk",
+          "role": "Frontend Developer",
+          "joinDate": "2024-01-20"
+        },
+        {
+          "name": "Mr. R. Kumar",
+          "designation": "Mathematics Teacher",
+          "photo": "/images/staff/kumar.jpg", 
+          "experience": "12 years",
+          "email": "kumar@ktmv.edu.lk",
+          "role": "Content Specialist",
+          "joinDate": "2024-01-25"
+        },
+        {
+          "name": "Mrs. L. Devi",
+          "designation": "English Teacher",
+          "photo": "/images/staff/devi.jpg",
+          "experience": "10 years",
+          "email": "devi@ktmv.edu.lk",
+          "role": "UI/UX Designer",
+          "joinDate": "2024-02-01"
+        },
+        {
+          "name": "Mr. A. Nair",
+          "designation": "Physics Teacher",
+          "photo": "/images/staff/nair.jpg",
+          "experience": "14 years",
+          "email": "nair@ktmv.edu.lk",
+          "role": "Database Administrator",
+          "joinDate": "2024-02-10"
+        }
+      ],
+      "objectives": [
+        "Develop responsive web-based learning platform",
+        "Create interactive assessment modules",
+        "Implement progress tracking system",
+        "Design mobile-friendly interface"
+      ],
+      "currentProgress": 65,
+      "milestones": [
+        {"name": "Requirements Analysis", "status": "completed", "date": "2024-02-15"},
+        {"name": "System Design", "status": "completed", "date": "2024-03-30"},
+        {"name": "Development Phase 1", "status": "ongoing", "date": "2024-06-30"},
+        {"name": "Testing & Deployment", "status": "pending", "date": "2024-10-15"}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tamil Cultural Heritage Documentation",
+      "description": "Comprehensive digital archive of Tamil cultural practices and historical artifacts",
+      "type": "individual",
+      "status": "completed",
+      "priority": "medium",
+      "startDate": "2023-08-01",
+      "endDate": "2024-02-28",
+      "budget": "Rs. 180,000",
+      "department": "Tamil Literature",
+      "leader": {
+        "name": "Mrs. S. Lakshmi Devi",
+        "designation": "Tamil Language Head",
+        "photo": "/images/staff/lakshmi.jpg",
+        "experience": "20+ years in Tamil Literature & Culture",
+        "email": "lakshmi@ktmv.edu.lk",
+        "phone": "+94 77 345 6789",
+        "role": "Solo Researcher"
+      },
+      "members": [],
+      "objectives": [
+        "Document 50+ traditional Tamil folk songs",
+        "Create digital archive of historical artifacts",
+        "Produce educational video series",
+        "Develop interactive cultural timeline"
+      ],
+      "achievements": [
+        "Documented 78 traditional songs from elderly community members",
+        "Created interactive online museum with 200+ artifacts",
+        "Received Cultural Preservation Award from Ministry",
+        "Generated 15+ hours of educational video content"
+      ],
+      "finalRating": 4.8,
+      "recognition": ["Cultural Preservation Award 2024", "Best Individual Project"]
+    },
+    {
+      "id": 3,
+      "title": "Science Laboratory Modernization Initiative",
+      "description": "Upgrading science laboratories with modern equipment and digital learning tools",
+      "type": "group", 
+      "status": "upcoming",
+      "priority": "high",
+      "plannedStartDate": "2024-10-01",
+      "expectedEndDate": "2025-06-30",
+      "estimatedBudget": "Rs. 750,000",
+      "department": "Science",
+      "leader": {
+        "name": "Dr. P. Krishnan",
+        "designation": "Science Department Head",
+        "photo": "/images/staff/krishnan.jpg",
+        "experience": "18+ years in Educational Sciences",
+        "email": "krishnan@ktmv.edu.lk",
+        "phone": "+94 77 456 7890",
+        "role": "Project Leader"
+      },
+      "members": [
+        {
+          "name": "Mr. A. Nair",
+          "designation": "Physics Teacher",
+          "photo": "/images/staff/nair2.jpg",
+          "experience": "14 years",
+          "email": "nair@ktmv.edu.lk",
+          "role": "Physics Lab Coordinator"
+        },
+        {
+          "name": "Mrs. M. Sharma",
+          "designation": "Chemistry Teacher",
+          "photo": "/images/staff/sharma.jpg",
+          "experience": "11 years", 
+          "email": "sharma@ktmv.edu.lk",
+          "role": "Chemistry Lab Coordinator"
+        },
+        {
+          "name": "Mr. J. Wilson",
+          "designation": "Biology Teacher",
+          "photo": "/images/staff/wilson.jpg",
+          "experience": "9 years",
+          "email": "wilson@ktmv.edu.lk",
+          "role": "Biology Lab Coordinator"
+        }
+      ],
+      "plannedObjectives": [
+        "Install modern laboratory equipment",
+        "Implement digital experiment recording system",
+        "Create virtual lab simulation software",
+        "Train teachers on new technologies"
+      ]
+    }
+  ],
+  "studentProjects": [
+    {
+      "id": 1,
+      "title": "Smart Campus IoT Management System",
+      "description": "Internet of Things solution for campus energy management and security monitoring",
+      "type": "group",
+      "status": "ongoing",
+      "category": "technology",
+      "startDate": "2024-02-01",
+      "expectedEndDate": "2024-11-30",
+      "budget": "Rs. 125,000",
+      "incharge": {
+        "name": "Dr. K. Murugan",
+        "designation": "Project Supervisor",
+        "photo": "/images/staff/murugan.jpg",
+        "email": "murugan@ktmv.edu.lk",
+        "phone": "+94 77 234 5678",
+        "department": "Computer Science"
+      },
+      "leader": {
+        "name": "Arun Kumar Rajesh",
+        "class": "Grade 12A",
+        "year": "2024",
+        "photo": "/images/students/arun.jpg",
+        "role": "Team Leader & Lead Developer",
+        "studentId": "2024/CS/001",
+        "email": "arun.rajesh@student.ktmv.edu.lk",
+        "skills": ["React.js", "Node.js", "IoT", "Hardware Integration"]
+      },
+      "members": [
+        {
+          "name": "Priya Sharma Devi",
+          "class": "Grade 12A", 
+          "year": "2024",
+          "photo": "/images/students/priya.jpg",
+          "role": "UI/UX Designer",
+          "studentId": "2024/CS/002",
+          "email": "priya.sharma@student.ktmv.edu.lk",
+          "skills": ["Figma", "Adobe XD", "Frontend Development"]
+        },
+        {
+          "name": "Ravi Nair Kumar",
+          "class": "Grade 12B",
+          "year": "2024",
+          "photo": "/images/students/ravi.jpg",
+          "role": "Backend Developer",
+          "studentId": "2024/CS/003", 
+          "email": "ravi.nair@student.ktmv.edu.lk",
+          "skills": ["Python", "Database Management", "API Development"]
+        },
+        {
+          "name": "Meera Patel Singh",
+          "class": "Grade 11A",
+          "year": "2024",
+          "photo": "/images/students/meera.jpg",
+          "role": "Research Analyst",
+          "studentId": "2024/CS/004",
+          "email": "meera.patel@student.ktmv.edu.lk",
+          "skills": ["Data Analysis", "Technical Writing", "Testing"]
+        },
+        {
+          "name": "Suresh Kumar Tamil",
+          "class": "Grade 12C",
+          "year": "2024",
+          "photo": "/images/students/suresh.jpg",
+          "role": "Hardware Specialist",
+          "studentId": "2024/CS/005",
+          "email": "suresh.kumar@student.ktmv.edu.lk",
+          "skills": ["Arduino", "Raspberry Pi", "Sensor Integration"]
+        }
+      ],
+      "objectives": [
+        "Develop campus energy monitoring system",
+        "Implement security camera integration",
+        "Create mobile application for administrators",
+        "Deploy sensor network across campus"
+      ],
+      "currentProgress": 70,
+      "technologies": ["React.js", "Node.js", "MongoDB", "Arduino", "Raspberry Pi"],
+      "achievements": [
+        "Successfully deployed 15 sensors across campus",
+        "Developed working prototype of mobile app",
+        "Reduced energy consumption by 20% in pilot area"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Environmental Air Quality Monitoring App",
+      "description": "Mobile application for real-time air quality monitoring using IoT sensors",
+      "type": "individual",
+      "status": "completed",
+      "category": "environment",
+      "startDate": "2023-09-15",
+      "endDate": "2024-03-20",
+      "budget": "Rs. 45,000",
+      "incharge": {
+        "name": "Dr. P. Krishnan",
+        "designation": "Project Supervisor",
+        "photo": "/images/staff/krishnan.jpg",
+        "email": "krishnan@ktmv.edu.lk",
+        "phone": "+94 77 456 7890",
+        "department": "Environmental Science"
+      },
+      "leader": {
+        "name": "Kavitha Nair Lakshmi",
+        "class": "Grade 11B",
+        "year": "2024", 
+        "photo": "/images/students/kavitha.jpg",
+        "role": "Solo Developer & Researcher",
+        "studentId": "2024/ES/001",
+        "email": "kavitha.nair@student.ktmv.edu.lk",
+        "skills": ["Flutter", "Dart", "Environmental Science", "Data Analysis"]
+      },
+      "members": [],
+      "objectives": [
+        "Develop cross-platform mobile application",
+        "Integrate with environmental sensors",
+        "Create data visualization dashboard",
+        "Implement alert system for pollution levels"
+      ],
+      "technologies": ["Flutter", "Firebase", "IoT Sensors", "API Integration"],
+      "achievements": [
+        "Developed fully functional mobile app with 95% accuracy",
+        "Won 2nd place in Provincial Science Fair 2024",
+        "App downloaded by 500+ community members",
+        "Featured in local environmental awareness campaign"
+      ],
+      "finalRating": 4.6,
+      "recognition": ["Provincial Science Fair 2nd Place", "Environmental Innovation Award"]
+    },
+    {
+      "id": 3,
+      "title": "AI-Powered Study Assistant for Tamil Literature",
+      "description": "Artificial intelligence application to help students learn Tamil literature and poetry",
+      "type": "group",
+      "status": "upcoming",
+      "category": "education",
+      "plannedStartDate": "2024-10-15",
+      "expectedEndDate": "2025-08-30",
+      "estimatedBudget": "Rs. 95,000",
+      "incharge": {
+        "name": "Mrs. S. Lakshmi Devi",
+        "designation": "Project Supervisor",
+        "photo": "/images/staff/lakshmi.jpg",
+        "email": "lakshmi@ktmv.edu.lk",
+        "phone": "+94 77 345 6789",
+        "department": "Tamil Literature"
+      },
+      "leader": {
+        "name": "Harini Das Murugan",
+        "class": "Grade 11C",
+        "year": "2025",
+        "photo": "/images/students/harini.jpg",
+        "role": "Team Leader & AI Researcher",
+        "studentId": "2025/TL/001",
+        "email": "harini.das@student.ktmv.edu.lk",
+        "skills": ["Python", "Machine Learning", "Tamil Literature", "NLP"]
+      },
+      "members": [
+        {
+          "name": "Mohammed Ali Hassan",
+          "class": "Grade 11C",
+          "year": "2025",
+          "photo": "/images/students/mohammed.jpg",
+          "role": "Backend Developer",
+          "studentId": "2025/TL/002",
+          "email": "mohammed.ali@student.ktmv.edu.lk",
+          "skills": ["Python", "Django", "Database Design"]
+        },
+        {
+          "name": "Deepika Tamil Selvi",
+          "class": "Grade 10A",
+          "year": "2025", 
+          "photo": "/images/students/deepika.jpg",
+          "role": "Content Specialist",
+          "studentId": "2025/TL/003",
+          "email": "deepika.tamil@student.ktmv.edu.lk",
+          "skills": ["Tamil Literature", "Content Creation", "Linguistics"]
+        }
+      ],
+      "plannedObjectives": [
+        "Develop AI model for Tamil poetry analysis",
+        "Create interactive learning modules",
+        "Implement speech recognition for pronunciation",
+        "Build comprehensive literature database"
+      ],
+      "plannedTechnologies": ["Python", "TensorFlow", "Natural Language Processing", "React Native"]
+    }
+  ],
+  "projectStatistics": {
+    "totalTeacherProjects": {
+      "completed": 12,
+      "ongoing": 8,
+      "upcoming": 5,
+      "total": 25
+    },
+    "totalStudentProjects": {
+      "completed": 34,
+      "ongoing": 16,
+      "upcoming": 12,
+      "total": 62
+    },
+    "budgetAllocation": {
+      "teacherProjects": "Rs. 2,450,000",
+      "studentProjects": "Rs. 890,000",
+      "totalBudget": "Rs. 3,340,000"
+    },
+    "successRate": {
+      "teacherProjects": "92%",
+      "studentProjects": "87%",
+      "overall": "89%"
+    }
+  }
+}
